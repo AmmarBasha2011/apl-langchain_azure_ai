@@ -1,0 +1,20 @@
+{
+  "name": "langchain_azure_ai",
+  "package": "langchain-azure-ai",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_azure_ai — مكتبة langchain_azure_ai للغة APL للغة APL",
+  "description": "مكتبة langchain_azure_ai للغة APL. كلمات عربية للغة APL تلف حزمة langchain_azure_ai.",
+  "entry": "langchain_azure_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-azure-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_azure_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_azure_ai"
+}
